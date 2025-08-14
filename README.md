@@ -1,6 +1,6 @@
-# 🪙 Binance Exchange Bot Template
+# Binance Exchange Bot Template
 
-This is a simple Python template project directory that connects to a Binance account using the [CCXT](https://github.com/ccxt/ccxt) library.
+**This is a simple Python template project directory that connects to a Binance account using the [CCXT](https://github.com/ccxt/ccxt) library.**
 
 ## 🛠 Requirements
 
