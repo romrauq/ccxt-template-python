@@ -14,23 +14,27 @@ This is a simple Python template project directory that connects to a Binance ac
 
 1. **Clone the repository** or download the source code.
 
+   ```
+   git clone https://github.com/romrauq/ccxt-template-python.git
+   ```
+
 2. **Setup virtual environment**
    ```
    python -m venv {virtual_env}
    ```
 3. **Activate Virtual environment (Using CMD)**
 
-```
-venv\scripts\activate
-```
+   ```
+   venv\scripts\activate
+   ```
 
-3. **Activate Virtual environment (Using Bash)**
+4. **Activate Virtual environment (Using Bash)**
 
-```
-source venv\scripts\activate
-```
+   ```
+   source venv\scripts\activate
+   ```
 
-4. **Install dependencies using requirements.txt**:
+5. **Install dependencies using requirements.txt**:
    ```
    pip install -r requirements.txt
    ```
